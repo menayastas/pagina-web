@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+/*Cuerpo principal*/
+body{
+    font-family: 'Outfit', sans-serif;/*Tipo de fuente*/
+    font-size: 20px;/*Tamaño de fuente*/
+    margin: 0;/*margen*/
+    padding: 0;/**/
+    background-color:  #030303 ;/*color de fondo*/
+}
+/*Navegacion*/
+nav, button{
+    border: none;
+    font-family: 'Bebas Neue', sans-serif;/*Tipo de la letra para la barra de navegación*/
+    background-color: #3da0ab; ;/*Fondo de barra de navegación*/
+    padding: 0.5rem; /*Tamaño de margen*/
+    color: #003d3a;/*color*/
+    text-align: center;/*alineacion del texto*/
+    font-size: 20px; /*Tamaño de fuente*/
+}
+header p{
+    font: 'Outfit', sans-serif;/*Tipo de fuente*/
+    font-size: 25px;/*Tamaño de fuente*/
+    text-align: center; /* Centra horizontalmente el texto dentro del footer */
+    color: #FDFBED;
+}
+header{
+    background-color:  #3c3c3c ;/*color de fondo*/
+    width: 100%;               /* o un valor como 800px */
+    height: 100%;             /* aumenta el alto */
+    padding: 1px;
+    text-align: center;
+}
+/*Titulos*/
+h1{
+    font-family: 'Bebas Neue', sans-serif;/*Tipo de la letra */
+    color: #f5f1e6; /*Color de la fuente*/
+    text-align: center;/*alineacion del texto*/
+    font-size: 50px; /*Tamaño de fuente*/
+}
+h2{
+    font-family: 'Bebas Neue', sans-serif;/*Tipo de la letra */
+    color: #d9ffe8; /*Color de la fuente*/
+    text-align: center;/*alineacion del texto*/
+    font-size: 30px; /*Tamaño de fuente*/
+}
+/*Textos*/
+p{
+    font: 'Outfit', sans-serif;/*Tipo de fuente*/
+    font-size: 20px;/*Tamaño de fuente*/
+    text-align: justify; /* Centra horizontalmente el texto dentro del footer */
+    color: #FDFBED; /* Color del texto negro (ojo, esto hará que el texto no se vea porque fondo y texto son negro) */
+}
+ul li, p{
+    font: 'Outfit', sans-serif;/*Tipo de fuente*/
+    font-size: 20px;/*Tamaño de fuente*/
+    text-align: justify; /* Centra horizontalmente el texto dentro del footer */
+    color: #FDFBED; /* Color del texto negro (ojo, esto hará que el texto no se vea porque fondo y texto son negro) */
+    list-style-image: url('estrella.png '); /*Tipo de icono del listado*/
+}
+#corte{
+    background-color: #3da0ab;
+    padding: 1px;
+}
+footer p{
+    background: #01344f; /* Color de fondo negro */
+    text-align: center; /* Centra horizontalmente el texto dentro del footer */
+    padding: 1rem; /* Espacio interno (relleno) de 1 rem (unidad relativa, suele ser 16px) */
+    margin-top: 5px;  /* Margen superior de 20 píxeles para separar el footer del contenido anterior */
+}
+a, button{
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+button{
+    text-decoration: underline;
+    color: white;
+    cursor: pointer;
+}
+
+#claro{
+    color:white;
+}
+#obscuro{
+    color:black;
+}

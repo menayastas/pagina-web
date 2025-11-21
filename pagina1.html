@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta datos  -->
+     <!-- Encriptación -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Titulo de la pagina WEB  -->
+    <title>EP2:Mini sitio FRONT-END</title>
+    <!-- Nombre de los autores  -->
+    <meta name="author" content="Oscar Loyola | Sebastian Hernandez | Alfredo Mena" /> 
+    <!-- Es el Favi con icono dentro de la carpeta -->
+    <link rel="icon" href="favi.png" type="image/png">
+    <!-- Conexion con el CSS creado-->
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <main>
+        <header>
+                <!-- Es el titulo inical de la página  -->
+                <h1>Conoce mas de nuestra pagina</h1>
+        </header>
+        <nav>
+            <!-- Forma para navegar entre las diferentes paginas si existieran-->
+            <a href="index.html">Pagina principal</a>
+            <a href="pagina2.html">Listado</a>
+        </nav>
+            <!--Explicamos quienes somos  -->
+        <section1>
+            <h2>¿Quiénes somos?</h2>
+            <p>Somos un equipo apasionado por la música, la historia y el arte. Nuestro objetivo es dar visibilidad a los artistas que han marcado generaciones a través de su talento, influencia y legado. Esta página fue creada como un proyecto colaborativo para explorar, compartir y celebrar a los mejores músicos del siglo.</p>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYYQ0BDdgYlPN3X9mc6LXqVAl1W9W5Ry2E9g&s" alt="Conservatorio Nacional de Puebla" id="imagen">
+        </section1>
+            <!--Explicamos como contactarnos  -->
+        <section2>
+            <h2>Si gustan recibir más información registarse en los siguientes campos </h2>
+                <form action = "/procesar" method="post">
+                <label for = "nombre"> Nombre(s): </label> 
+                <input type ="test" id="nombre" name ="nombre" placeholder="Escribe tu nombre(s)"><br>
+                <label for = "apellido_paterno" > Apellido Paterno: </label> 
+                <input type ="test" id="apellido_paterno" name = "apellido_paterno" placeholder="Ingresa tu apellido paterno"><br>
+                <label for = "apellido_materno"> Apellido Materno: </label> 
+                <input type ="test" id="apellido_materno" name = "apellido_materno" placeholder="Ingresa tu apellido materno"><br>
+                <label for = "edad"> Edad: </label> 
+                <input type ="number" id="edad" name = "edad" placeholder="Ingresa tu edad" min="1" max="125"><br>
+                <label for = "fecha_nacimineto"> Fecha de nacimiento: </label> 
+                <input type ="date" id="fecha_nacimineto" name = "fecha_nacimineto" placeholder="Ingresa tu fecha_nacimineto"><br>
+                <label for ="comentarios">Comentario(s)</label><br>
+                <textarea name="comentarios" placeholder="ingresa los comentarios que tengas" rows ="4" cols="40"></textarea><br>
+                <label for="pais">Pais </label>
+                <select name ="pais" id ="pais">
+                    <option value ="">==Selecciona una opción</option>
+                    <option value ="mx">México</option>
+                    <option value ="ar">Argentina</option>
+                    <option value ="co">Colombia</option>
+                    <option value ="us">Estados Unidos</option>
+                </select><br>
+                <button type ="submit">Enviar</button>
+                <button type ="reset">Limpiar</button><br>
+        </form>
+        </section2>
+        <section3>
+            <!-- Indico a quien le pertenece la pagina-->
+            <footer>
+                <p>@ 2025 Mi pagina Web | Todos los derechos reservados</p>
+            </footer>
+        </section3>
+    </main>
+    <script src="script2.js"></script>
+</body>
+</html>

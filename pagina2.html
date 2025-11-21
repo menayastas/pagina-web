@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta datos  -->
+     <!-- Encriptación -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Titulo de la pagina WEB  -->
+    <title>EP2:Mini sitio FRONT-END</title>
+    <!-- Nombre de los autores  -->
+    <meta name="author" content="Oscar Loyola | Sebastian Hernandez | Alfredo Mena" /> 
+    <!-- Es el Favi con icono dentro de la carpeta -->
+    <link rel="icon" href="favi.png" type="image/png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <main>
+            <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+            <a class="navbar-brand" href="#">Listado de musicos mas relevantes de la época</a>  <!-- Mi tipo encabezado-->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav"> <!-- Aqui coloco una opción de navehacion para que sea mas facil y usable-->
+                <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link active" href="index.html">Pagina principal</a></li>
+                <li class="nav-item"><a class="nav-link" href="pagina1.html">Conocenos</a></li>
+                </ul>
+            </div>
+             </div>
+            </nav>
+        <!-- Pues aca puse mi header -->
+        <header class="bg-light py-5">
+            <div class="container text-center">
+            <h1 class="display-5">Listado de los mejores musicos contemporaneos.</h1>
+            </div>
+        </header>
+        <!-- Sección de artistas destacados -->
+<section id="artistas" class="py-5">
+  <div class="container">
+    <h2 class="mb-4 text-center">Los Mejores Artistas del Siglo</h2>
+    <div class="row g-4">
+
+      <!-- Artista 1: Michael Jackson -->
+      <div class="col-12 col-sm-6 col-md-4">
+        <div class="card h-100">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3vgBQHapSKcrD5dJk1pS330C87tMEuw0ylA&s" class="card-img-top" alt="Michael Jackson">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Michael Jackson</h5>
+            <p class="card-text"><strong>Éxito más grande:</strong> "Thriller" (álbum más vendido de todos los tiempos).</p>
+            <p class="card-text"><strong>Dato curioso:</strong> Inventó el famoso paso de baile "moonwalk" en 1983.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Artista 2: The Beatles -->
+      <div class="col-12 col-sm-6 col-md-4">
+        <div class="card h-100">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI8ER8Pm_Q86QWZSboAfqtra1VghvWXzAvAQ&s" class="card-img-top" alt="The Beatles">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">The Beatles</h5>
+            <p class="card-text"><strong>Éxito más grande:</strong> "Hey Jude" y muchos otros n°1.</p>
+            <p class="card-text"><strong>Dato curioso:</strong> Su álbum "Sgt. Pepper's" revolucionó el concepto de disco temático.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Artista 3: Beyoncé -->
+      <div class="col-12 col-sm-6 col-md-4">
+        <div class="card h-100">
+          <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHseBAR8qxAU0aJfvvIFM7FsxSN5DSg8h8lhWNGFC6uvqY7tKr-aOev7fNbcdwFM04WD8Ppz-rOuKFzyNQldtRJxCMWpYOaUgRLj3lN-0" class="card-img-top" alt="Beyoncé">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Beyoncé</h5>
+            <p class="card-text"><strong>Éxito más grande:</strong> "Single Ladies" y "Crazy in Love".</p>
+            <p class="card-text"><strong>Dato curioso:</strong> Fue la primera mujer negra en liderar Coachella (2018).</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Artista 4: Queen -->
+      <div class="col-12 col-sm-6 col-md-4">
+        <div class="card h-100">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnYyju2SsAhTrI-6t2Qwo_hNqVdwioEvOWXg&s" class="card-img-top" alt="Queen">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Queen</h5>
+            <p class="card-text"><strong>Éxito más grande:</strong> "Bohemian Rhapsody".</p>
+            <p class="card-text"><strong>Dato curioso:</strong> Mezclaron rock, ópera y balada en una sola canción, algo inédito en los 70.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Artista 5: Shakira -->
+      <div class="col-12 col-sm-6 col-md-4">
+        <div class="card h-100">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzU4JiWFJ-Pf9SXOdMljBcC88Hjfi087Eftw&s" class="card-img-top" alt="Shakira">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Shakira</h5>
+            <p class="card-text"><strong>Éxito más grande:</strong> "Hips Don’t Lie".</p>
+            <p class="card-text"><strong>Dato curioso:</strong> Habla 6 idiomas y ha cantado en 4; ha participado en 3 Mundiales.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+        
+    </main>
+</body>
+</html>
+

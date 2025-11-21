@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+/*Cuerpo principal*/
+body{
+    font-family: 'Outfit', sans-serif;/*Tipo de fuente*/
+    font-size: 20px;/*Tamaño de fuente*/
+    margin: 0;/*margen*/
+    padding: 0;/**/
+    background-color: #f4f4f4 ;/*color de fondo*/
+}
+/*Navegacion*/
+nav{
+    font-family: 'Bebas Neue', sans-serif;/*Tipo de la letra para la barra de navegación*/
+    background-color: #00311f; ;/*Fondo de barra de navegación*/
+    padding: 0.5rem; /*Tamaño de margen*/
+    color: #003d3a;/*color*/
+    text-align: center;/*alineacion del texto*/
+    font-size: 20px; /*Tamaño de fuente*/
+}
+header p{
+    font: 'Outfit', sans-serif;/*Tipo de fuente*/
+    font-size: 25px;/*Tamaño de fuente*/
+    text-align: center; /* Centra horizontalmente el texto dentro del footer */
+    color: #1c1c1c;
+}
+header{
+    background-color:  #030303 ;/*color de fondo*/
+    width: 100%;               /* o un valor como 800px */
+    height: 100%;             /* aumenta el alto */
+    padding: 1px;
+    text-align: center;
+}
+/*Titulos*/
+h1{
+    font-family: 'Bebas Neue', sans-serif;/*Tipo de la letra */
+    color: #7e102c; /*Color de la fuente*/
+    text-align: center;/*alineacion del texto*/
+    font-size: 50px; /*Tamaño de fuente*/
+}
+h2{
+    font-family: 'Bebas Neue', sans-serif;/*Tipo de la letra */
+    color: #7e102c; /*Color de la fuente*/
+    text-align: center;/*alineacion del texto*/
+    font-size: 30px; /*Tamaño de fuente*/
+}
+/*Textos*/
+p{
+    font: 'Outfit', sans-serif;/*Tipo de fuente*/
+    font-size: 20px;/*Tamaño de fuente*/
+    text-align: justify; /* Centra horizontalmente el texto dentro del footer */
+    color: #1c1c1c; /* Color del texto negro (ojo, esto hará que el texto no se vea porque fondo y texto son negro) */
+}
+/*Formulario*/
+form{
+    background: gray ; /*Color de fondo*/
+    padding: 15px; /*Separacion */
+    border-radius: 8px; /*Redondeo  */
+    box-shadow: 0 0 5px rgba(0 0 0 1) ;
+}
+label{
+    display: block;
+    margin-top: 10px;
+}
+input,textarea, select,button{
+    width: 99.5%; /* Ancho total del elemento igual al 100% de su contenedor */
+    padding: 8px; /* En tablas, une los bordes de celdas para que no se vean dobles */
+    margin-top: 5px; /* Espacio externo uniforme de 15 píxeles alrededor del elemento */
+    border: 1px solid black; /* Borde de 1 píxel, sólido y negro */
+    border-radius: 5px; /* Bordes redondeados con radio de 5 píxeles */
+}
+/*imagen*/
+img{
+    display: block; /*Condicion de imagen a bloque en su comportamineto*/
+    margin-left: auto; /*Separacion Izquierda*/
+    margin-right: auto; /*Separacion Derecha*/
+}
+/*pie de pagina*/
+footer p{
+    background: #01344f; /* Color de fondo negro */
+    text-align: center; /* Centra horizontalmente el texto dentro del footer */
+    padding: 1rem; /* Espacio interno (relleno) de 1 rem (unidad relativa, suele ser 16px) */
+    margin-top: 5px;  /* Margen superior de 20 píxeles para separar el footer del contenido anterior */
+}
